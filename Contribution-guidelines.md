@@ -9,7 +9,7 @@ If you are not familiar with Github, follow the instructions mentioned on how to
 
 ### 2. Create new chapter
 
-Each directory within the repo is organized to maintain consistency. For writing new tutorial, you will be focused on _/content_ directory. You want to create new directories for each chapter
+Each directory within the repo is organized to maintain consistency. For writing new tutorial, you will be focused on **_/content_** directory. You want to create new directories for each chapter
 
 From the root of the repo, create new chapter
 
