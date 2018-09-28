@@ -1,5 +1,5 @@
 # How to write my first tutorial?
-Thank you for contributing to this workshop! We are using [hugo](https://gohugo.io/) as a framework to maintain consistency and for publishing tutorials to website. 
+Thank you for contributing to this workshop! We are using [hugo](https://gohugo.io/) as a framework to maintain consistency and to automate publishing tutorials to Github.  
 
 ### 1. Clone or Fork the repo 
 
