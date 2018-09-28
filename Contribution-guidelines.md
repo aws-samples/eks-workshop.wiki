@@ -69,4 +69,4 @@ We are strictly using **Markdown** for tutorials
 
 You might want to take a note of these formatting guidelines as you write yours
 
-* Code of Conduct
+# Code of Conduct
