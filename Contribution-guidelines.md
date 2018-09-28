@@ -62,11 +62,11 @@ draft: true
 ```
 You can see that chapter and weight are not set, and draft is set to true. If you want to determine order, add weight to the frontmatter.
 
-Note: The two examples of frontmatter above are in two different formats. These formats are interchangable, but not mixable. If you use any key: value style settings, don't try to mix in key = value. Keep it consistent per page, but changing from one page to the next is acceptable.
+Note: The two examples of frontmatter above are in two different formats. These formats are interchangable, but not mixable. If you use any key: value style settings, don't try to mix in `key = value`. Keep it consistent per page, but changing from one page to the next is acceptable.
 
 # Which format do I need to use?
 We are strictly using **Markdown** for tutorials
 
-You might want to take a note of these formatting guidelines as you write yours
+You might want to take a note of these formatting guidelines as you write your tutorials
 
 
