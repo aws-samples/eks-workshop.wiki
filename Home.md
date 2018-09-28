@@ -1,6 +1,6 @@
 Welcome to the eks-workshop wiki!
 
-You will find more info on,
+Browse each of these topics to find more info:
 
 * Contribution Guidelines
 
