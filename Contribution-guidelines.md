@@ -9,7 +9,7 @@ If you are not familiar with Github, follow the instructions mentioned on how to
 
 ### 2. Create new chapter
 
-Each directory within the repo is organized to maintain consistency. For writing new tutorial, you will be focused on **_/content_** directory. You want to create new directories for each chapter
+Each directory within the repo is organized to maintain consistency. For writing new tutorial, you will be focused on **_/content_** directory (read below for uploading images). You want to create new directories for each chapter
 
 From the root of the repo, create new chapter
 
@@ -69,4 +69,10 @@ We are strictly using **Markdown** for tutorials
 
 You might want to take a note of these formatting guidelines as you write your tutorials
 
+## Where to upload Images?
+Images can be uploaded to **_/static/images_** directory. Here is an example for linking an image using markdown syntax 
+![alt text](images/imagefilename.svg)
 
+We prefer SVG for any diagrams, or original artwork. If SVG isn't available, then PNG, followed by JPG/GIF
+
+Try to include largest image possible. We dynamically resize downward, but not up. 
