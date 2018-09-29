@@ -71,7 +71,8 @@ You might want to take a note of these formatting guidelines as you write your t
 
 ## Where to upload Images?
 Images can be uploaded to **_/static/images_** directory. Here is an example for linking an image using markdown syntax 
-![alt text](images/imagefilename.svg)
+
+`![alt text](images/imagefilename.svg)`
 
 We prefer SVG for any diagrams, or original artwork. If SVG isn't available, then PNG, followed by JPG/GIF
 
