@@ -7,7 +7,7 @@ Go to [eks-workshop repo](https://github.com/aws-samples/eks-workshop), on the t
 
 If you are not familiar with Github, follow the instructions mentioned on how to [Fork a repo](https://help.github.com/articles/fork-a-repo/)
 
-### 2. Follow eks-workshop repo to install hugo, npm and other installation instructions
+### 2. Follow [eks-workshop repo](https://github.com/aws-samples/eks-workshop) to install hugo, npm and other setup instructions
 
 ### 3. Create new chapter
 
