@@ -7,7 +7,9 @@ Go to [eks-workshop repo](https://github.com/aws-samples/eks-workshop), on the t
 
 If you are not familiar with Github, follow the instructions mentioned on how to [Fork a repo](https://help.github.com/articles/fork-a-repo/)
 
-### 2. Create new chapter
+### 2. Follow eks-workshop repo to install hugo, npm and other installation instructions
+
+### 3. Create new chapter
 
 Each directory within the repo is organized to maintain consistency. For writing new tutorial, you will be focused on **_/content_** directory (read below for uploading images). You want to create new directories for each chapter
 
@@ -44,7 +46,7 @@ If you want to see the site without including draft pages use `npm run server`.
 
 When the site is built and deployed (from any branch), only non-draft pages are included. No drafts are ever published publicly.
 
-### 3. Create new content
+### 4. Create new content
 
 To write new content in your chapter, run 
 
