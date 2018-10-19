@@ -6,8 +6,8 @@ All the testing will be done on Integration branch (https://eksworkshop.com/inte
 |---|---|---|---|---|
 | Logging (https://eksworkshop.com/integration/logging/) | Vijay Sikha |   |   |   |
 | Autoscaling (https://eksworkshop.com/integration/scaling/)  |  Peter Dalbhanjan |   |   |   |
-| Helm (https://eksworkshop.com/integration/helm/)  | Peter Dalbhanjan |   |   |   |
-| Jenkins (https://eksworkshop.com/integration/jenkins/)  | Brent Langston |   |   |   |
+| Helm (https://eksworkshop.com/integration/helm/)  | Peter Dalbhanjan |   |   | Good from Brent  |
+| Jenkins (https://eksworkshop.com/integration/jenkins/)  | Brent Langston |   |   |  Good from Brent |
 | Prometheus (https://eksworkshop.com/integration/monitoring/ | Geremy Cohan |   |   |   |
 | CI/CD (link)  |   | Vijay Sikha |   |   |
 |   |   |   |   |   |
