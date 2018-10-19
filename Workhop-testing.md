@@ -8,6 +8,6 @@ All the testing will be done on Integration branch (https://eksworkshop.com/inte
 | Autoscaling (https://eksworkshop.com/integration/scaling/)  |  Peter Dalbhanjan |   |   |   |
 | Deploy Helm (https://eksworkshop.com/integration/helm/)  | Peter Dalbhanjan |   |   | Good from Brent; 👍🏽 from Peter  |
 | Prometheus (https://eksworkshop.com/integration/monitoring/ | Geremy Cohan |   |   |   |
-| CI/CD (link)  |   | Vijay Sikha |   |   |
+| CI/CD (link)  | Theo Salvo | Vijay Sikha |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
