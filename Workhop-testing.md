@@ -6,7 +6,7 @@ All the testing will be done on Integration branch (https://eksworkshop.com/inte
 |---|---|---|---|---|
 | Logging (https://eksworkshop.com/integration/logging/) | Vijay Sikha |   |   |   |
 | Autoscaling (https://eksworkshop.com/integration/scaling/)  |  Peter Dalbhanjan |   |   |   |
-| Deploy Helm (https://eksworkshop.com/integration/helm/)  | Peter Dalbhanjan | Geremy Cohen  |   | Good from Brent; 👍🏽 from Peter; 🤡 from Geremy  |
+| Deploy Helm (https://eksworkshop.com/integration/helm/)  | Peter Dalbhanjan | Geremy Cohen  |   | Good from Brent; 👍🏽 from Peter; 🤡 from Geremy ; 👍🏽 from Vijay |
 | Prometheus (https://eksworkshop.com/integration/monitoring/ | Geremy Cohen |   |   |   |
 | CI/CD (link)  | Theo Salvo | Vijay Sikha |   |   |
 | Dashboard  | Geremy Cohen  |   |   | 🤡 from Geremy  |
