@@ -62,7 +62,7 @@ You can see that chapter and weight are not set, and draft is set to true. If yo
 
 If you want to see the site without including draft pages use `npm run server`. 
 
-When the site is built and deployed (from any branch), only non-draft pages are included. No drafts are ever published publicly. We recommend to send the PR with `draft: false` as it helps with review process
+When the site is built and deployed (from any branch), only non-draft pages are included. No drafts are ever published publicly. We recommend to send the PR with `**draft: false**` as it helps with review process
 
 Note: The two examples of frontmatter above are in two different formats. These formats are interchangable, but not mixable. If you use any key: value style settings, don't try to mix in `key = value`. Keep it consistent per page, but changing from one page to the next is acceptable.
 
