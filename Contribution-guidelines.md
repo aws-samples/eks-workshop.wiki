@@ -38,13 +38,9 @@ pre = "<b>X. </b>"
 
 Lorem Ipsum.
 ```
-We can see the _front matter_ of the page includes a title, weight, chapter set to true by default. The chapter setting enables entry into the ToC. Weight determines the ToC order. At this time, you need to add one more line to this file `draft = true`. Draft status determines whether or not the page can be published. You can review your changes by running local hugo server. 
+We can see the _front matter_ of the page includes a title, weight, chapter set to true by default. The chapter setting enables entry into the ToC. Weight determines the ToC order. You can review your changes by running local hugo server. 
 
-To see the draft pages, you can run `npm run drafts`
-
-If you want to see the site without including draft pages use `npm run server`. 
-
-When the site is built and deployed (from any branch), only non-draft pages are included. No drafts are ever published publicly.
+You can run `npm run server` to see the changes locally
 
 ### 4. Create new content
 
@@ -62,7 +58,11 @@ date: 2018-09-28T18:29:10-04:00
 draft: true
 ---
 ```
-You can see that chapter and weight are not set, and draft is set to true. If you want to determine order, add weight to the frontmatter.
+You can see that chapter and weight are not set, and draft is set to true. If you want to determine order, add weight to the frontmatter. Draft status determines whether or not the page can be published. To see the draft pages, you can run `npm run drafts`
+
+If you want to see the site without including draft pages use `npm run server`. 
+
+When the site is built and deployed (from any branch), only non-draft pages are included. No drafts are ever published publicly. We recommend to send the PR with `draft: false` as it helps with review process
 
 Note: The two examples of frontmatter above are in two different formats. These formats are interchangable, but not mixable. If you use any key: value style settings, don't try to mix in `key = value`. Keep it consistent per page, but changing from one page to the next is acceptable.
 
