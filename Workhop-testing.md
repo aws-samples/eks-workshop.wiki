@@ -20,7 +20,7 @@ Add challenge script here
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   |   |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
 | Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   |   |
-| Introduction (https://eksworkshop.com/introduction/) |   |   |   |   |   |
+| Introduction (https://eksworkshop.com/introduction/) |   |   |   |   | 👍🏽 from Jay |
 | Prerequisites (https://eksworkshop.com/prerequisites/) | Jai |   |   |   |   |
 | Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
 | Kubernetes Dashboard (https://eksworkshop.com/dashboard/) | Prabhat | Brian |   |   |   |
@@ -28,7 +28,7 @@ Add challenge script here
 | Logging (https://eksworkshop.com/logging/) | Vijay |   |   |   |   |
 | CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   |   |   |   |
 | AutoScaling (https://eksworkshop.com/scaling/) |   |   |   |   |   |
-| Monitoring (https://eksworkshop.com/monitoring/) | Jai |   |   |   |   |
+| Monitoring (https://eksworkshop.com/monitoring/) | Jai |   |   |   | 👍🏽 from Jay |
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
 | Conclusion (https://eksworkshop.com/conclusion/) |   |   |   |   |   |
 |  |   |   |   |   |   |
