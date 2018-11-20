@@ -13,8 +13,8 @@ Add challenge script here
 
 | Tutorial Name | Testing owner | Testing owner2  | Added challenge Q & A | Critical error | Everything works  👍🏽 🤡|
 |---|---|---|---|---|---|
-| Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   |   |
-| Network Policies (https://eksworkshop.com/calico/) | Theo | Trevor |   |   |   |
+| Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   | 👍🏽 from Trevor  |
+| Network Policies (https://eksworkshop.com/calico/) | Theo | Trevor |   |   | 👍🏽 from Trevor  |
 | Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   |   |
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   | 👍🏽 from Carmen  |
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   |   |
