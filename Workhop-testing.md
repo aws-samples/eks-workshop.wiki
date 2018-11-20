@@ -10,6 +10,7 @@ All the testing will be done on Master branch (https://eksworkshop.com/)
 | Service Mesh (https://eksworkshop.com/servicemesh/) |   |   |   |   |   |
 | Batch (https://eksworkshop.com/batch/) |   |   |   |   |   |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) |   |   |   |   |   |
+| Healthchecks (https://eksworkshop.com/healthchecks/) |   |   |   |   |   |
 | Introduction (https://eksworkshop.com/introduction/) |   |   |   |   |   |
 | Prerequisites (https://eksworkshop.com/prerequisites/) |   |   |   |   |   |
 | Launch EKS (https://eksworkshop.com/eksctl/) |   |   |   |   |   |
