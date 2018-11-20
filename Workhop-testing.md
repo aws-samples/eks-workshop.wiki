@@ -24,7 +24,7 @@ Add challenge script here
 | Prerequisites (https://eksworkshop.com/prerequisites/) | Jai |   |   |   | 👍🏽 from Jai  |
 | Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
 | Kubernetes Dashboard (https://eksworkshop.com/dashboard/) | Prabhat | Brian |   |   |   |
-| Deploy Microservices (https://eksworkshop.com/deploy/) |   |   |   |   |   |
+| Deploy Microservices (https://eksworkshop.com/deploy/) |   |   |   |   | 👍🏽 from Jai |
 | Logging (https://eksworkshop.com/logging/) | Vijay |   |   |   |   |
 | CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   |   |   |   |
 | AutoScaling (https://eksworkshop.com/scaling/) |   |   |   |   |   |
