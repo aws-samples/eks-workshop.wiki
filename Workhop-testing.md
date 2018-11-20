@@ -17,7 +17,7 @@ If you have trouble connecting to the Public IP:Port of the worker, then the tra
 3) Challenge Q & A
 Challenge Example: 
 ```text
-{{%expand "Show me the command" %}}
+{{%expand "Expand here to see the solution" %}}
 
 kubectl proxy --port=8080 --address='0.0.0.0' --disable-filter=true &
 This will start the proxy, listen on port 8080, listen on all interfaces, and will disable the filtering of non-localhost requests.
