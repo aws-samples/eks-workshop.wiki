@@ -38,7 +38,7 @@ This command will continue to run in the background of the current terminal's se
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
 | Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   | 👍🏽 from Carmen  |
 | Introduction (https://eksworkshop.com/introduction/) |  Geremy |   |   |   |🤡 from Geremy  |
-| Prerequisites (https://eksworkshop.com/prerequisites/) | Jai |   |   |   | 👍🏽 from Jai  |
+| Prerequisites (https://eksworkshop.com/prerequisites/) | Jai | Geremy  |   |   | 👍🏽 from Jai 🤡 from Geremy |
 | Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
 | Kubernetes Dashboard (https://eksworkshop.com/dashboard/) | Prabhat | Brian |   |   |   |
 | Deploy Microservices (https://eksworkshop.com/deploy/) | Jai |   |   |   | 👍🏽 from Jai |
