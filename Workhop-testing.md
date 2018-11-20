@@ -45,7 +45,7 @@ This command will continue to run in the background of the current terminal's se
 | Logging (https://eksworkshop.com/logging/) | Vijay |   |   |   |   |
 | CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   |   |   |   |
 | AutoScaling (https://eksworkshop.com/scaling/) |   |   |   |   |   |
-| Monitoring (https://eksworkshop.com/monitoring/) | Jai |   |   |   | 👍🏽 from Jai |
+| Monitoring (https://eksworkshop.com/monitoring/) | Jai |   | 2 |   | 👍🏽 from Jai |
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
 | Conclusion (https://eksworkshop.com/conclusion/) |   |   |   |   |   |
 |  |   |   |   |   |   |
