@@ -3,14 +3,31 @@ Date: 11-20-18
 All the testing will be done on Master branch (https://eksworkshop.com/)
 
 Things to watch:
-1) NodePort - highligt to open Security Group, also provide info about Network limitation because most standard WIFI blocks ephemeral ports (1024-65535). Suggest to use phone tethering
-Add notice script here
+1) NodePort - highlight to open Security Group, also provide info about Network limitation because most standard WIFI blocks ephemeral ports (1024-65535). Suggest to use phone tethering
+Add notice script here:
+```text
+{{% notice tip %}}
+NodePort leverage the network configuration of the Worker Node. You will need to ensure that you have added the relevant network ports to the Security group assigned to the Worker node in EC2 Instances.
 
+If you have trouble connecting to the Public IP:Port of the worker, then the traffic may be blocked by a VPN/Firewall/Wifi Network Policy. You may try from a cell phone or tethered connection.
+{{% /notice %}}
+```
 2) File linking, upload files to repo rather than using personal repos. See here: https://eksworkshop.com/logging/deploy/
 
 3) Challenge Q & A
-Add challenge script here
+Challenge Example: 
+```text
+{{%expand "Show me the command" %}}
 
+kubectl proxy --port=8080 --address='0.0.0.0' --disable-filter=true &
+This will start the proxy, listen on port 8080, listen on all interfaces, and will disable the filtering of non-localhost requests.
+
+This command will continue to run in the background of the current terminal's session.
+
+{{% notice warning %}} We are disabling request filtering, a security feature that guards against XSRF attacks. This isn't recommended for a production environment, but is useful for our dev environment. {{% /notice %}}
+
+{{% /expand %}}
+```
 | Tutorial Name | Testing owner | Testing owner2  | Added challenge Q & A | Critical error | Everything works  👍🏽 🤡|
 |---|---|---|---|---|---|
 | Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   | 👍🏽 from Trevor  |
