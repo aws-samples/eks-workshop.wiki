@@ -13,17 +13,17 @@ Add challenge script here
 
 | Tutorial Name | Testing owner | Testing owner2  | Added challenge Q & A | Critical error | Everything works  👍🏽 🤡|
 |---|---|---|---|---|---|
-| Helm (https://eksworkshop.com/helm/) |   |   |   |   |   |
-| Network Policies (https://eksworkshop.com/calico/) |   |   |   |   |   |
-| Statefulsets (https://eksworkshop.com/statefulset/) |   |   |   |   |   |
-| Service Mesh (https://eksworkshop.com/servicemesh/) |   |   |   |   |   |
-| Batch (https://eksworkshop.com/batch/) |   |   |   |   |   |
-| Tracing with X-Ray (https://eksworkshop.com/x-ray) |   |   |   |   |   |
-| Healthchecks (https://eksworkshop.com/healthchecks/) |   |   |   |   |   |
+| Helm (https://eksworkshop.com/helm/) | Theo  |   |   |   |   |
+| Network Policies (https://eksworkshop.com/calico/) | Theo |   |   |   |   |
+| Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   |   |
+| Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   |   |
+| Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   |   |
+| Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
+| Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   |   |
 | Introduction (https://eksworkshop.com/introduction/) |   |   |   |   |   |
 | Prerequisites (https://eksworkshop.com/prerequisites/) |   |   |   |   |   |
-| Launch EKS (https://eksworkshop.com/eksctl/) |   |   |   |   |   |
-| Kubernetes Dashboard (https://eksworkshop.com/dashboard/) |   |   |   |   |   |
+| Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
+| Kubernetes Dashboard (https://eksworkshop.com/dashboard/) | Prabhat | Brian |   |   |   |
 | Deploy Microservices (https://eksworkshop.com/deploy/) |   |   |   |   |   |
 | Logging (https://eksworkshop.com/logging/) |   |   |   |   |   |
 | CI/CD (https://eksworkshop.com/codepipeline/) |   |   |   |   |   |
