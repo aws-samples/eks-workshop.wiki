@@ -19,7 +19,7 @@ Add challenge script here
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   | 👍🏽 from Carmen  |
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   |   |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
-| Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   |   |
+| Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   | 👍🏽 from Carmen  |
 | Introduction (https://eksworkshop.com/introduction/) |   |   |   |   |  |
 | Prerequisites (https://eksworkshop.com/prerequisites/) | Jai |   |   |   | 👍🏽 from Jai  |
 | Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
