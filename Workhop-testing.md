@@ -15,7 +15,7 @@ Add challenge script here
 |---|---|---|---|---|---|
 | Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   | 👍🏽 from Trevor  |
 | Network Policies (https://eksworkshop.com/calico/) | Theo | Trevor |   |   | 👍🏽 from Trevor  |
-| Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   |   |
+| Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   | 👍🏽 from Nikita  |
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   | 👍🏽 from Carmen  |
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   |   |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
@@ -32,7 +32,6 @@ Add challenge script here
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
 | Conclusion (https://eksworkshop.com/conclusion/) |   |   |   |   |   |
 |  |   |   |   |   |   |
-
 
 
 
