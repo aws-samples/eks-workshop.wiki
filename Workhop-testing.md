@@ -2,7 +2,7 @@ Date: 11-20-18
 
 All the testing will be done on Master branch (https://eksworkshop.com/)
 
-Things to check:
+Things to watch:
 1) NodePort - highligt to open Security Group, also provide info about Network limitation because most standard WIFI blocks ephemeral ports (1024-65535). Suggest to use phone tethering
 Add notice script here
 
