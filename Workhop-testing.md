@@ -30,7 +30,7 @@ Challenge Example:
 | Network Policies (https://eksworkshop.com/calico/) | Theo | Trevor |   |   | 👍🏽 from Trevor  |
 | Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   | 👍🏽 from Nikita  |
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   | 👍🏽 from Carmen  |
-| Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   |   |
+| Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   | 👍🏽 from Nikita  |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
 | Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   | 👍🏽 from Carmen  |
 | Introduction (https://eksworkshop.com/introduction/) |  Geremy |   |   |   |🤡 from Geremy  |
@@ -45,6 +45,5 @@ Challenge Example:
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
 | Conclusion (https://eksworkshop.com/conclusion/) |   |   |   |   |   |
 |  |   |   |   |   |   |
-
 
 
