@@ -30,7 +30,7 @@ This command will continue to run in the background of the current terminal's se
 ```
 | Tutorial Name | Testing owner | Testing owner2  | Added challenge Q & A | Critical error | Everything works  👍🏽 🤡|
 |---|---|---|---|---|---|
-| Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   | 👍🏽 from Trevor  |
+| Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   | 👍🏽 from Trevor 👍🏽 from Vijay |
 | Network Policies (https://eksworkshop.com/calico/) | Theo | Trevor |   |   | 👍🏽 from Trevor  |
 | Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   | 👍🏽 from Nikita  |
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   | 👍🏽 from Carmen  |
