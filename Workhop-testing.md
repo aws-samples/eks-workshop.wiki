@@ -32,7 +32,7 @@ Challenge Example:
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   |   | 👍🏽 from Carmen  |
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   | 👍🏽 from Nikita  |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
-| Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |   |   | 👍🏽 from Carmen  |
+| Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |  👍🏽 from Shawn |   | 👍🏽 from Carmen  👍🏽 from Shawn (PR submitted)|
 | Introduction (https://eksworkshop.com/introduction/) |  Geremy |   |   |   |🤡 from Geremy  |
 | Prerequisites (https://eksworkshop.com/prerequisites/) | Jai | Geremy  |   |   | 👍🏽 from Jai 🤡 from Geremy |
 | Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
