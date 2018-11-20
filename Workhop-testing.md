@@ -25,8 +25,8 @@ Add challenge script here
 | Launch EKS (https://eksworkshop.com/eksctl/) | Prabhat | Brian |   |   |   |
 | Kubernetes Dashboard (https://eksworkshop.com/dashboard/) | Prabhat | Brian |   |   |   |
 | Deploy Microservices (https://eksworkshop.com/deploy/) |   |   |   |   |   |
-| Logging (https://eksworkshop.com/logging/) |   |   |   |   |   |
-| CI/CD (https://eksworkshop.com/codepipeline/) |   |   |   |   |   |
+| Logging (https://eksworkshop.com/logging/) | Vijay |   |   |   |   |
+| CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   |   |   |   |
 | AutoScaling (https://eksworkshop.com/scaling/) |   |   |   |   |   |
 | Monitoring (https://eksworkshop.com/monitoring/) |   |   |   |   |   |
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
