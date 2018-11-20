@@ -4,7 +4,12 @@ All the testing will be done on Master branch (https://eksworkshop.com/)
 
 Things to check:
 1) NodePort - highligt to open Security Group, also provide info about Network limitation because most standard WIFI blocks ephemeral ports (1024-65535). Suggest to use phone tethering
+Add notice script here
+
 2) File linking, upload files to repo rather than using personal repos. See here: https://eksworkshop.com/logging/deploy/
+
+3) Challenge Q & A
+Add challenge script here
 
 | Tutorial Name | Testing owner | Testing owner2  | Added challenge Q & A | Critical error | Everything works  👍🏽 🤡|
 |---|---|---|---|---|---|
