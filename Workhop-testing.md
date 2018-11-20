@@ -17,15 +17,11 @@ If you have trouble connecting to the Public IP:Port of the worker, then the tra
 3) Challenge Q & A
 Challenge Example: 
 ```text
+#### Challenge:
+**<Question>**
+
 {{%expand "Expand here to see the solution" %}}
-
-kubectl proxy --port=8080 --address='0.0.0.0' --disable-filter=true &
-This will start the proxy, listen on port 8080, listen on all interfaces, and will disable the filtering of non-localhost requests.
-
-This command will continue to run in the background of the current terminal's session.
-
-{{% notice warning %}} We are disabling request filtering, a security feature that guards against XSRF attacks. This isn't recommended for a production environment, but is useful for our dev environment. {{% /notice %}}
-
+<Solution>
 {{% /expand %}}
 ```
 | Tutorial Name | Testing owner | Testing owner2  | Added challenge Q & A | Critical error | Everything works  👍🏽 🤡|
