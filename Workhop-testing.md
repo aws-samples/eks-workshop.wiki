@@ -41,7 +41,7 @@ Challenge Example:
 | Logging (https://eksworkshop.com/logging/) | Vijay |   |   |   |   |
 | CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   |   |   |   |
 | AutoScaling (https://eksworkshop.com/scaling/) |   |   |   |   |   |
-| Monitoring (https://eksworkshop.com/monitoring/) | Jai | Peter | 2 |   | 👍🏽 from Jai 👍🏽 from Peter |
+| Monitoring (https://eksworkshop.com/monitoring/) | Jai | Peter | 👍🏽 from Peter  |   | 👍🏽 from Jai 👍🏽 from Peter |
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
 | Conclusion (https://eksworkshop.com/conclusion/) |   |   |   |   |   |
 |  |   |   |   |   |   |
