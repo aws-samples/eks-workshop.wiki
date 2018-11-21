@@ -39,7 +39,7 @@ Challenge Example:
 | Kubernetes Dashboard (https://eksworkshop.com/dashboard/) | Prabhat | Brian |   |   |   |
 | Deploy Microservices (https://eksworkshop.com/deploy/) | Jai |   |   |   | 👍🏽 from Jai |
 | Logging (https://eksworkshop.com/logging/) | Vijay |   |   | Vijay - issue with cwl streaming to es  |   |
-| CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   | PR submitted  | Vijay - URL to create cloud formation template for code pipeline is broken  |   |
+| CI/CD (https://eksworkshop.com/codepipeline/) | Vijay |   | PR submitted  |   |  Vijay - pending issue and PR |
 | AutoScaling (https://eksworkshop.com/scaling/) |   |   |   |   |   |
 | Monitoring (https://eksworkshop.com/monitoring/) | Jai | Peter | 👍🏽 from Peter  |   | 👍🏽 from Jai 👍🏽 from Peter |
 | Cleanup (https://eksworkshop.com/cleanup/) |   |   |   |   |   |
