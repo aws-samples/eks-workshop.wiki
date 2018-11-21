@@ -31,7 +31,7 @@ Challenge Example:
 | Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   | 👍🏽 from Nikita 🤡 from Geremy  |
 | Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   | https://github.com/aws-samples/eks-workshop/issues/151 (please verify and suggest solution), and minor stuff here https://github.com/aws-samples/eks-workshop/pull/153  | 👍🏽 from Carmen 🤡 from Geremy pending issue and PR  |
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   | 👍🏽 from Nikita  |
-| Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
+| Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   | 👍🏽 from Shawn  |
 | Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |  👍🏽 from Shawn |   | 👍🏽 from Carmen  👍🏽 from Shawn (PR submitted)|
 | Introduction (https://eksworkshop.com/introduction/) |  Geremy |   |   |   |🤡 from Geremy  |
 | Prerequisites (https://eksworkshop.com/prerequisites/) | Jai | Geremy  |   |   | 👍🏽 from Jai 🤡 from Geremy |
