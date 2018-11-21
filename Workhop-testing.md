@@ -29,7 +29,7 @@ Challenge Example:
 | Helm (https://eksworkshop.com/helm_root/) | Vijay  | Trevor  |   |   | 👍🏽 from Trevor 👍🏽 from Vijay |
 | Network Policies (https://eksworkshop.com/calico/) | Theo | Trevor |   |   | 👍🏽 from Trevor  |
 | Statefulsets (https://eksworkshop.com/statefulset/) | Geremy | Nikita |   |   | 👍🏽 from Nikita 🤡 from Geremy  |
-| Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   | https://github.com/aws-samples/eks-workshop/issues/151 (please verifya and suggest solution)  | 👍🏽 from Carmen 🤡 from Geremy aside pending issue and PR  |
+| Service Mesh (https://eksworkshop.com/servicemesh/) | Geremy  | Carmen |   | https://github.com/aws-samples/eks-workshop/issues/151 (please verify and suggest solution)  | 👍🏽 from Carmen 🤡 from Geremy pending issue and PR  |
 | Batch (https://eksworkshop.com/batch/) | Brian | Nikita |   |   | 👍🏽 from Nikita  |
 | Tracing with X-Ray (https://eksworkshop.com/x-ray) | Brian | Shawn |   |   |   |
 | Healthchecks (https://eksworkshop.com/healthchecks/) | Carmen | Shawn |  👍🏽 from Shawn |   | 👍🏽 from Carmen  👍🏽 from Shawn (PR submitted)|
